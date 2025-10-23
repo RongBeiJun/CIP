@@ -1,0 +1,6 @@
+id=CoreIdleProgram
+name=CoreIdleProgram
+version=v1.5
+versionCode=20220222
+author=RBJ
+description=CoreIdleProgram(简称CIP)是用于在空闲时休眠cpu核心的模块(但也不止用于此)，适用于膏通8核cpu(mtk由酷安老哥测试可行)
